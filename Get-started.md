@@ -24,10 +24,30 @@ Select the project and click
 
 On your local computer do:
 
-    cd /c/development/github/
+    cd /c/development/devops/
     git clone <url>
 
 ## Setup CSharp project
 
 Start VisualStudio and create a new project.
+
+![devops-new-project-1.png](devops-new-project-1.png)
+
+![devops-new-project-2.png](devops-new-project-2.png)
+
+In this example we use a .Net standard project. You may choose any project you like. 
+
+Right click on the project and select "Manage Nuget Packages"
+
+![devops-new-project-3.png](devops-new-project-3.png)
+
+Search for the SolidCI.Azure nuget package and install it.
+
+![devops-new-project-4.png](devops-new-project-4.png)
+
+
+
+
+
+
 
