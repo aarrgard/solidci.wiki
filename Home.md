@@ -16,4 +16,4 @@ The project contains powershell scripts that can be used in the build pipeline.
  * Addeing metadata to dll:s
  * Generating additional code
 
-[Get started](GetStarted.md)
+[Get started](Get-started)
