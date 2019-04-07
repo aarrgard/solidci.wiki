@@ -16,4 +16,9 @@ The project contains powershell scripts that can be used in the build pipeline.
  * Addeing metadata to dll:s
  * Generating additional code
 
+## Used in the solid projects
+* [SolidProxy](https://github.com/aarrgard/solidproxy/wiki)
+* [SolidRpc](https://github.com/aarrgard/solidrpc/wiki) 
+
+
 [Get started](Get-started)
