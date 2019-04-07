@@ -4,7 +4,8 @@ This page will get you started in vsts.
  1. You need an account in [Azure DevOps](https://azure.microsoft.com/en-us/services/devops/)
  1. [Create a new project](#create-a-new-project)
  1. [Clone the repository](#clone-the-repository)
- 1. [Setup C# project](#setup-csharp-project)
+ 1. [Setup C# projects](#setup-csharp-projects)
+ 1. [Configure build pipeline](#configure-build-pipeline)
 
 ## Create a new project
 Click on the "New project" button:
@@ -27,7 +28,7 @@ On your local computer do:
     cd /c/development/devops/
     git clone <url>
 
-## Setup CSharp project
+## Setup CSharp projects
 
 Start VisualStudio and create a new project.
 
@@ -35,9 +36,11 @@ Start VisualStudio and create a new project.
 
 ![devops-new-project-2.png](devops-new-project-2.png)
 
-In this example we use a .Net standard project. You may choose any project you like. 
+In this example we use a ".Net standard project". You may choose any project you like. 
 
-Right click on the project and select "Manage Nuget Packages"
+Create another ".Net standard project" called "SolidCI".
+
+Right click on the "SolidCI" project and select "Manage Nuget Packages"
 
 ![devops-new-project-3.png](devops-new-project-3.png)
 
@@ -45,6 +48,19 @@ Search for the SolidCI.Azure nuget package and install it.
 
 ![devops-new-project-4.png](devops-new-project-4.png)
 
+you should now have the setup files in the "SolidCI/Content/Setup" folder
+
+![devops-new-project-5.png](devops-new-project-5.png)
+
+##Configure build pipeline
+Open a bash shell at the root of the git repository and create the setup files.
+
+in bash
+
+    touch azure-pipelines.xml
+    touch nuget.config
+
+Include the files in the solution and copy the content from the SolidCI/Content/Setup folder.
 
 
 
