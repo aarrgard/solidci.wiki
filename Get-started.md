@@ -7,6 +7,7 @@ This page will get you started in vsts.
  1. [Setup C# projects](#setup-csharp-projects)
  1. [Configure build pipeline](#configure-build-pipeline)
  1. [Push in git](#push-in-git)
+ 1. [Create feeds](#create-feeds)
  1. [Create build pipeline](#create-build-pipeline)
 
 ## Create a new project
@@ -80,6 +81,9 @@ then add files and push them to git.
     git add .
     git commit -m "Intitial commit"
     git push
+
+## Create feeds
+
 
 ## Create build pipeline
 
