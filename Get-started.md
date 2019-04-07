@@ -6,6 +6,8 @@ This page will get you started in vsts.
  1. [Clone the repository](#clone-the-repository)
  1. [Setup C# projects](#setup-csharp-projects)
  1. [Configure build pipeline](#configure-build-pipeline)
+ 1. [Push in git](#push-in-git)
+ 1. [Create build pipeline](#create-build-pipeline)
 
 ## Create a new project
 Click on the "New project" button:
@@ -57,6 +59,7 @@ Open a bash shell at the root of the git repository and create the setup files.
 
 in bash
 
+    touch solidci-powershell-bootstrap.xml
     touch azure-pipelines.xml
     touch nuget.config
 
@@ -65,7 +68,19 @@ Include the files in the solution and copy the content from the SolidCI/Content/
 ![devops-configure-pipeline-1.png](devops-configure-pipeline-1.png)
 ![devops-configure-pipeline-2.png](devops-configure-pipeline-2.png)
 
+## Push in git
+Before we add and push the files to the git repo we need to exclude some of the files and folders. Add the following files to the .gitignore file.
 
+    echo ".vs" >> .gitignore
+    echo "obj" >> .gitignore
+    echo "bin" >> .gitignore
 
+then add files and push them to git.
 
+    git add .
+    git commit -m "Intitial commit"
+    git push
 
+## Create build pipeline
+
+Navigate to the 
