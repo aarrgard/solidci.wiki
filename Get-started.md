@@ -52,7 +52,7 @@ you should now have the setup files in the "SolidCI/Content/Setup" folder
 
 ![devops-new-project-5.png](devops-new-project-5.png)
 
-##Configure build pipeline
+## Configure build pipeline
 Open a bash shell at the root of the git repository and create the setup files.
 
 in bash
@@ -62,6 +62,8 @@ in bash
 
 Include the files in the solution and copy the content from the SolidCI/Content/Setup folder.
 
+![devops-configure-pipeline-1.png](devops-configure-pipeline-1.png)
+![devops-configure-pipeline-2.png](devops-configure-pipeline-2.png)
 
 
 
