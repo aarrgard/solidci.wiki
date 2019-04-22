@@ -85,7 +85,7 @@ then add files and push them to git.
 ## Create feeds
 Create the two feeds "Released" and "Prereleased"
 
-Make sure that the build pipeline can access the feeds as contributors.
+Make sure that the build service can access the feeds as contributors. ie. if your project is named "SolidProjects" then the "SolidProjects Build Service" should be added as a contributor.
 
 ![devops-configure-feed-1.png](devops-configure-feed-1.png)
 
