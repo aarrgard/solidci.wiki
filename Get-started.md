@@ -83,7 +83,13 @@ then add files and push them to git.
     git push
 
 ## Create feeds
+Create the two feeds "Released" and "Prereleased"
 
+Make sure that the build pipeline can access the feeds as contributors.
+
+![devops-configure-feed-1.png](devops-configure-feed-1.png)
+
+![devops-configure-feed-2.png](devops-configure-feed-2.png)
 
 ## Create build pipeline
 
