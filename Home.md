@@ -13,7 +13,7 @@ to create a new package in the "Prerelease" feed.
 The project contains powershell scripts that can be used in the build pipeline.
 
  * Setting correct project versions
- * Addeing metadata to dll:s
+ * Adding metadata to dll:s
  * Generating additional code
 
 ## Used in the solid projects
