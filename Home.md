@@ -19,6 +19,13 @@ Queue a new build with the _SemVer.PreRelease_ variable set to _release_. Nuget 
 
 Merge the branch to master.
 
+## Update .csproj settings.
+Before each project is build in the solution there is a task that updates/adds the settings in the .csproj file. In order to set the _Authors_ property just add the following line as build variable(project specific or group)
+
+    csproj.Authors=Authors:Me, myself and I
+
+Since the settings are added as envirinment variables in upper case we cannot use the name of the setting to determine property in the .csproj file(csproj.Authors becomes CSPROJ_AUTHORS). Therefore the part before the first colon is used as name of the property.
+
 ## Tools to manage CI pipeline
 The project contains powershell scripts that can be used in the build pipeline.
 
