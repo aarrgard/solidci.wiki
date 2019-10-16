@@ -39,7 +39,7 @@ Start VisualStudio and create a new project.
 
 ![devops-new-project-2.png](devops-new-project-2.png)
 
-In this example we use a ".Net standard project". You may choose any project you like. 
+In this example we use a ".Net standard project". You may choose any project you like. If you have a test project you can use that one. One of the benefits of using the test projects to reference the AzureCI is that the test projects will probably not be packed as an artifact.
 
 Create another ".Net standard project" called "SolidCI".
 
