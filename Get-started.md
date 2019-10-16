@@ -60,8 +60,8 @@ Open a bash shell at the root of the git repository and create the setup files.
 
 in bash
 
-    touch solidci-powershell-bootstrap.xml
-    touch azure-pipelines.xml
+    touch solidci-powershell-bootstrap.ps1
+    touch azure-pipelines.yml
     touch nuget.config
 
 Include the files in the solution and copy the content from the SolidCI/Content/Setup folder.
