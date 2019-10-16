@@ -34,6 +34,7 @@ The project contains powershell scripts that can be used in the build pipeline.
  * Generating additional code
 
 ## Used in the solid projects
+* [SolidJson](https://github.com/aarrgard/solidjson/wiki)
 * [SolidProxy](https://github.com/aarrgard/solidproxy/wiki)
 * [SolidRpc](https://github.com/aarrgard/solidrpc/wiki) 
 
